@@ -1,3 +1,8 @@
+<!-- 
+    TO DO:
+        -1.Crear Componentes básicos
+        -2.Definir estructurado de la página.
+-->
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,6 +11,19 @@
     <title>Medellin Tours</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/output.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @layer{
+            h2{
+                @apply text-lg font-semibold text-wrap text-left;
+            }
+        }
+        @layer components{
+            .ui-card{
+                @apply block;
+            }
+        }
+    </style>
 </head>
 <body>
     <header class="block w-full h-auto">
@@ -19,8 +37,8 @@
         </nav>
     </header>
     <main>
-        <section class="hero">
-            <h1>Nada como volver donde uno es contento.</h1>
+        <section class="hero ">
+            <h1 class="text-xl font-bold text-wrap text-left">Nada como volver donde uno es contento.</h1>
             <h2>Descubre Medellín, una ciudad llena de cultura, belleza y tradición que te enamorará con cada rincón.</h2>
             <button><a href="">Explorar Medellin</a></button>
         </section>
